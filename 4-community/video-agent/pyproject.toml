@@ -16,7 +16,7 @@ tenacity = "^8.2.3"
 structlog = "^24.1.0"
 rich = "^13.7.0"
 tomli = "^2.0.1"
-langchain-core = "^0.1.30"
+langchain-core = "^0.1.53"
 langgraph = "^0.0.26"
 langchain-openai = "^0.0.8"
 tavily-python = "^0.3.1"
@@ -31,7 +31,7 @@ uagents-ai-engine = "^0.1.2"
 
 
 [tool.poetry.group.dev.dependencies]
-black = "^24.2.0"
+black = "^24.3.0"
 pre-commit = "^3.6.2"
 pytest = "^7.4.0"
 
